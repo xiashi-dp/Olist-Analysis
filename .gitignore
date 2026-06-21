@@ -1,7 +1,7 @@
 # 数据文件（太大，不上传）
 *.csv
 *.db
-*.pbix
+# *.pbix  （如果你之后想上传 Power BI 文件，删掉这行前面的 #）
 
 # Python 缓存
 __pycache__/

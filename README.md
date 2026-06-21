@@ -34,9 +34,14 @@ olist-project/
 │   ├── 03_category_analysis.sql # 品类分析
 │   └── 04_cohort_retention.sql  # 留存分析
 ├── dashboard/
-│   └── olist_dashboard.pbix     # Power BI 看板
+│   ├── dashboard_preview.png    # Power BI 看板截图
+│   └── olist_dashboard.pbix     # Power BI 看板文件
 └── README.md
 ```
+
+## 看板展示
+
+![Power BI 看板截图](dashboard/image.png)
 
 ## 工具链
 
